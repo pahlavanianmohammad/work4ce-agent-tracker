@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller build leftovers
+build/
+dist/
+*.spec
+agenttracker_build_*/
+
+# AgentTracker runtime data (never commit someone's accounts and notes)
+tracker_data.json
+new_files.log
+reminders.log
+startup.log
+error.log
+profile.json
+reminder.wav
+chime.wav
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
