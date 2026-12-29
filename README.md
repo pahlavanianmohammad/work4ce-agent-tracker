@@ -22,7 +22,7 @@ English · [فارسی](README.fa.md) · [中文](README.zh-CN.md)
 
 ## Why AgentTracker exists
 
-Free tiers are generous, and that is exactly the problem. You open a task on Claude, an hour later the agent is paused, and the clock that tells you *when* it wakes up is buried somewhere inside a browser tab you already closed.
+Free tiers are generous, and that is exactly the problem. You open a task on Claude, 5 minutes later the agent is paused, and the clock that tells you *when* it wakes up is buried somewhere inside a browser tab you already closed.
 
 So you do what every serious free-tier user does: **you build a workforce.**
 
